@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact - Foot Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Icônes -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>Football Universe</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="bouton">Accueil</a></li>
+            <li><a href="football.html" class="bouton">Présentation</a></li>
+            <li><a href="celebrite.html" class="bouton">Célébrités</a></li>
+            <li><a href="competition.html" class="bouton">Compétitions</a></li>
+            <li><a href="contact.html" class="bouton-contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="contact-header">
+    <h2>Contactez-nous</h2>
+    <p>Une question sur notre site ? Envoyez-nous un message.</p>
+</section>
+
+
+<section class="contact-container">
+
+    <!-- Informations -->
+    <div class="contact-info">
+
+        <h3>Nos coordonnées</h3>
+
+        <p><i class="fas fa-map-marker-alt"></i>ESMT Dakar, Sénégal</p>
+
+        <p><i class="fas fa-phone"></i> +221 78 000 00 00</p>
+
+        <p><i class="fas fa-envelope"></i> contact@footuniverse.com</p>
+
+        <p><i class="fas fa-clock"></i> Lun - Ven : 9h00 - 18h00</p>
+</div>
+</div>
+<div class="contact-map">
+
+<iframe
+src="https://maps.google.com/maps?q=ESMT%20Dakar&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="250"
+style="border:0;"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+</div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Formulaire -->
+    <div class="contact-form">
+
+        <h3>Envoyer un message</h3>
+
+        <form id="contactForm">
+
+            <label></label>
+            <input type="text" placeholder="Votre nom" required>
+
+            <label></label>
+            <input type="email" placeholder="Votre email" required>
+
+            <label></label>
+            <input type="text" placeholder="Sujet du message">
+
+            <label></label>
+            <textarea rows="5" placeholder="Votre message..." required></textarea>
+
+            <button type="submit">
+                <i class="fas fa-paper-plane"></i> Envoyer
+            </button>
+
+            <p id="messageConfirmation" class="message-confirmation">
+                Message envoyé avec succès !
+            </p>
+
+        </form>
+
+    </div>
+ 
+</section>
+
+
+<footer>
+      <p>Projet HTML/CSS- LTI 1</p>
+        <p>Site réalisé par : TSOUMOU et GANDAR</p>
+        <p>2026</p>
+</footer>
+
+<script>
+
+const form = document.getElementById("contactForm");
+const message = document.getElementById("messageConfirmation");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    message.style.display = "block";
+
+    setTimeout(function(){
+        message.style.display = "none";
+        form.reset();
+    },4000);
+
+});
+
+</script>
+
+
+</body>
+</html>

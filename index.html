@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Football</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Football Universe</div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html" class="bouton-index">Acceuil</a></li>
+                <li><a href="football.html" class="bouton">Découvrir le Football</a></li>
+                <li><a href="celebrite.html" class="bouton">Célébrités</a></li>
+                <li><a href="competition.html" class="bouton">Compétitions</a></li>
+                <li><a href="contact.html" class="bouton">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="acceuil">
+        <h2>Bienvenue sur Football Universe</h2>
+        <p>
+           Le football est considéré comme le sport le plus populaire au monde, car il dépasse toutes les frontières culturelles et géographiques. Il est pratiqué par des millions de joueurs, des enfants aux professionnels, que ce soit dans des clubs, des écoles ou simplement dans la rue.
+
+De plus, il est suivi par des milliards de fans à travers la planète, que ce soit à la télévision, dans les stades ou sur les réseaux sociaux. Cette popularité mondiale s’explique par la simplicité de ses règles, l’émotion des matchs et la passion que le football suscite dans toutes les cultures, faisant de lui un véritable phénomène planétaire.
+        </p>
+        <img src="https://www.barcelo.com/guia-turismo/wp-content/uploads/2019/03/santiago-bernabeu-1.jpg" alt="stadedefootball" width="1000">
+        <section>
+            <h2>Le Football en chiffres</h2>
+            <div class="stats">
+                <div class="stat">
+                    <h3>4 Milliards</h3>
+                    <p>de fans dans le monde</p>
+                </div>
+                <div class="stat">
+                    <h3>211</h3>
+                    <P>fédérations membres FIFA</P>
+              </div>
+              <div class="stat">
+                <h3>32</h3>
+                <P>équipes en Coupe du monde</P>
+              </div>
+              <div class="stat">
+                <h3>200+</h3>
+                <p>pays ou le football est joué</p>
+              </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Projet HTML/CSS- LTI 1</p>
+        <p>Site réalisé par : TSOUMOU et GANDAR</p>
+        <p>2026</p>
+    </footer>
+    <button onclick="topFunction()" id="btnTop">^</button>
+    <script>
+        let mybutton =document.getElementById("btnTop");
+        window.onscroll = function() {scrollFunctioon()};
+        function scrollFunction() {
+            if (document.body.scrollTop> 200 || document.documentElement.scrollTop > 200){
+                mybutton.style.display = "block";
+            } else{
+                mybutton.style.display = "none";
+            }
+        }
+        function topFunction() {
+            document.body.scrollTop = 0;
+            document.documentElemnt.scrollTop = 0;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation du Football</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <header>
+        <h1>Présentation du Football</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="bouton">Acceuil</a></li>
+                <li><a href="football.html" class="bouton-football">Découvrir Le Football</a></li>
+                <li><a href="celebrite.html" class="bouton">Célébrités</a></li>
+                <li><a href="competition.html" class="bouton">Compétitions</a></li>
+                <li><a href="contact.html" class="bouton">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Bienvenue</h2>
+        <p>
+           Le football est un sport collectif qui oppose deux équipes de onze joueurs sur un terrain. Chaque équipe doit marquer des buts en envoyant le ballon dans le but adverse tout en respectant les règles du jeu.
+
+Ce sport est pratiqué dans presque tous les pays du monde et il est apprécié par des millions de personnes, aussi bien comme joueurs que comme spectateurs. Grâce à ses règles simples et à l’esprit d’équipe qu’il développe, le football est devenu l’un des sports les plus populaires au monde.
+        </p>
+        <section>
+            <h2>Histoire du Football</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>1863</h3>
+                    <P>La The Football Association a été créée en 1863 à London pour organiser et unifier les règles du football. Cette création a permis d’établir les premières règles officielles du football moderne et de distinguer ce sport du rugby.</P>
+                </div>
+                <div class="timeline-item">
+                <h3>1904</h3>
+                <p>Création de la FIFA à Paris pour gérer le football international.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1930</h3>
+                    <P>La première FIFA World Cup a été organisée en 1930 en Uruguay. Cette compétition a marqué le début du plus grand tournoi international de football entre les équipes nationales.</P>
+                </div>
+                <div class="timeline-item">
+                <h3>1955</h3>
+                <p>La UEFA Champions League a été créée en 1955 pour réunir les meilleurs clubs de football d’Europe. Cette compétition est devenue l’un des tournois de clubs les plus prestigieux et les plus suivis au monde.</p>
+                </div>
+                <div class="timeline-item">
+                <h3>1991</h3>
+                <p>Première FIFA Women’s World Cup, marquant le début de la compétition mondiale féminine.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2022</h3>
+                    <p>La 2022 FIFA World Cup s’est déroulée au Qatar et a été remportée par l’Argentina national football team. Cette victoire a marqué le troisième titre mondial de l’Argentine dans l’histoire de la compétition</p>
+                </div>
+            </div>
+        </section>
+        <section class="faq">
+            <h2>Questions fréquentes</h2>
+            <div class="faq-item">
+                <button class="faq-question">Quand a été créé le football moderne?</button>
+                <div class="faq-answer">
+                    <p>Le football moderne a été codifié en 1863 avec la créatrion de la Football Association en Angleterre.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Combien de joueurs dans une équipe?</button>
+                <div class="faq-answer">
+                    <p>Une équipe de football est composée de 11 joueurs sur le terrain.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Quelle compétition internationale est la plus importante en football ?</button>
+                <div class="faq-answer">
+                    <p>La Coupe du Monde de la FIFA.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Combien de temps dure un match de football ?</button>
+                <div class="faq-answer">
+                    <p>90 minutes, divisées en deux mi-temps de 45 minutes.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Quel est l’objectif principal dans un match de football ?</button>
+                <div class="faq-answer">
+                    <p>Marquer plus de buts que l’adversaire.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+     
+    <footer>
+        <p>Projet HTML/CSS- LTI 1</p>
+        <p>Site réalisé par : TSOUMOU et GANDAR </p>
+        <p>2026</p>
+    </footer>
+    <script>
+        let Questions = document.querySelectorAll(".faq-question");
+        questions.forEach(question => {
+            question.addEventListener("click", () => {
+            let answer = question.nextElementSibling;
+        if(answer.style.maxHeight){
+            answer.style.maxHeight = null;
+        }else{
+            answer.style.maxHeight = answer.scrollHeight + "px";
+        }
+    })
+        })
+    </script>
+    </body>
+</html>
