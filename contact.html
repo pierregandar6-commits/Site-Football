@@ -8,7 +8,6 @@
 
 <link rel="stylesheet" href="style.css">
 
-<!-- Icônes -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
@@ -29,7 +28,6 @@
     </nav>
 </header>
 
-
 <section class="contact-header">
     <h2>Contactez-nous</h2>
     <p>Une question sur notre site ? Envoyez-nous un message.</p>
@@ -38,7 +36,7 @@
 
 <section class="contact-container">
 
-    <!-- Informations -->
+    
     <div class="contact-info">
 
         <h3>Nos coordonnées</h3>
@@ -69,8 +67,6 @@ referrerpolicy="no-referrer-when-downgrade">
 
     </div>
 
-
-    <!-- Formulaire -->
     <div class="contact-form">
 
         <h3>Envoyer un message</h3>
@@ -106,29 +102,10 @@ referrerpolicy="no-referrer-when-downgrade">
 
 <footer>
       <p>Projet HTML/CSS- LTI 1</p>
-        <p>Site réalisé par : TSOUMOU et GANDAR</p>
+        <p>Site réalisé par : TSOUMOU et PIERRE</p>
         <p>2026</p>
 </footer>
 
-<script>
-
-const form = document.getElementById("contactForm");
-const message = document.getElementById("messageConfirmation");
-
-form.addEventListener("submit", function(e){
-
-    e.preventDefault();
-
-    message.style.display = "block";
-
-    setTimeout(function(){
-        message.style.display = "none";
-        form.reset();
-    },4000);
-
-});
-
-</script>
 
 
 </body>
